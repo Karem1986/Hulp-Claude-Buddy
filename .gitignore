@@ -3,5 +3,5 @@
 .env.*
 !.env.example
 
-# node modules
-/node_modules
+# venv files
+.venv/
