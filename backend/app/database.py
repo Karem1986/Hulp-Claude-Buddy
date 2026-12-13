@@ -8,6 +8,10 @@ def load_helppoints() -> list[dict]:
     with open(DATA_FILE, encoding="utf-8") as f:
         return json.load(f)
 
+# Find nearest help point
+def nearest_helpoint(postcode):
+    return postcode
+
 if __name__ == "__main__":
     points = load_helppoints()
     print(f"Loaded {len(points)} help points:")
