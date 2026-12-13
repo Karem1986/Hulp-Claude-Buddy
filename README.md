@@ -1,12 +1,12 @@
 # 1. Hulpie AI Buddie for whom and why social/wellbeing organisations should acquire it
 
-Hulpie is a Claude AI Agent tool made to act as the first point of contacts for victims of domestic abuse.
-It is an agent installed at the site's database in order to retrieve basic information about:
+Hulpie is a Claude AI Agent tool which acts as the first point of contacts for victims of domestic abuse.
+It is an agent installed at the site's first landing page in order to retrieve basic information about:
 
 - The nearest location to get help about domestic violence (need a dummy database to demo this)
-- Determines the level of urgency, to determine the most appropriate course of action for the visitor (1: is your life now at risk? if yes, call 112, 2: otherwise, ask for postcode , check database for nearest helppoint, provide info details to visitor's site)
+- Determines the level of urgency, to determine the most appropriate course of action for the visitor (1: is your life now at risk? if yes, call 112, 2: otherwise: it asks for postcode , check database for nearest helppoint, provide reply to the visitor's site)
 
-## Hulpie's Architecture
+## Hulpie's Stack
 
 - Clause API
 - Claude Python SDK

@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "name": "Veilig Punt Amsterdam (DEMO)",
+    "address": "Voorbeeldstraat 1",
+    "postcode": "1012AB",
+    "city": "Amsterdam",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+  {
+    "id": 2,
+    "name": "Safe women NL Amsterdam(DEMO)",
+    "address": "Voorbeeldstraat 1",
+    "postcode": "1012AB", 
+    "city": "Amsterdam",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+    
+  },
+  {
+    "id": 3,
+    "name": "Slachtofer hulp",
+    "address": "Voorstraat 35",
+    "postcode": "3541 FD",
+    "city": "Utrecht",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+  {
+    "id": 4,
+    "name": "Veilig Punt Amsterdam (DEMO)",
+    "address": "Lunastraat 20",
+    "postcode": "3020 TU",
+    "city": "Rotterdam",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+  {
+    "id": 5,
+    "name": "Safe women NL(DEMO)",
+    "address": "Letistraat 9",
+    "postcode": "2510 TH",
+    "city": "Den Haag",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+    
+  },
+  {
+    "id": 6,
+    "name": "Slachtofer hulp",
+    "address": "lichtenstraat 1",
+    "postcode": "5611 WR",
+    "city": "Eindhoven",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+  {
+    "id": 7,
+    "name": "Veilig Punt Amsterdam (DEMO)",
+    "address": "Brugstraat 34",
+    "postcode": "6229 TU",
+    "city": "Mastrich",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+  {
+    "id": 8,
+    "name": "Safe women NL(DEMO)",
+    "address": "Voorjoustraat 70",
+    "postcode": "97XXAB",
+    "city": "Groningen",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+    
+  },
+  {
+    "id": 9,
+    "name": "Slachtofer hulp",
+    "address": "beeldstraat 1",
+    "postcode": "8900 HK",
+    "city": "Leeuwarden",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  },
+    {
+    "id": 9,
+    "name": "Slachtofer hulp",
+    "address": "peerstraat 27",
+    "postcode": "7301 KL",
+    "city": "Apeldoorn",
+    "phone": "020-0000000",
+    "opening_hours": "Ma-Vr 09:00-17:00"
+  }
+]
